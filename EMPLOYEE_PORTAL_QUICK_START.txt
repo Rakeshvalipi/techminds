@@ -1,0 +1,136 @@
+# Quick Start Guide - Employee Portal
+
+## 🚀 Quick Access
+
+**Employee Portal URL:** `emp-otp-login.html`
+
+## 📋 Test Credentials (Demo)
+
+Copy & paste to test:
+
+**Employee 1:**
+- Phone: `9876543210`
+- Email: `john@techminds.com`
+
+**Employee 2:**
+- Phone: `9123456789`
+- Email: `jane@techminds.com`
+
+**Employee 3:**
+- Phone: `8999888777`
+- Email: `rajesh@techminds.com`
+
+**Employee 4:**
+- Phone: `9234567890`
+- Email: `priya@techminds.com`
+
+## 🔐 Login Flow
+
+```
+1. emp-otp-login.html (Enter phone or email)
+   ↓
+2. emp-otp-verify.html (Enter 6-digit OTP)
+   ↓
+3. emp-dashboard.html (Attendance dashboard)
+```
+
+## 📊 Dashboard Features
+
+| Feature | Location | Function |
+|---------|----------|----------|
+| Profile Info | Top Card | View employee details |
+| Stats Cards | Top Section | Present/Absent/Holiday counts |
+| Attendance Table | Main Area | Mark daily attendance |
+| Month Navigator | Table Header | Switch months |
+| Mark Buttons | Each Date Row | Present/Absent/Leave |
+| Logout | Top Right | Exit portal |
+
+## ⏱️ Important Timings
+
+- **OTP Validity**: 5 minutes
+- **Resend Cooldown**: 30 seconds
+- **Max OTP Attempts**: 3 tries
+- **Session Duration**: Until logout
+
+## 🎯 Common Tasks
+
+### Mark Today as Present
+1. Scroll to today's date in attendance table
+2. Click **"Present"** button
+3. Status updates immediately
+
+### Mark Entire Month as Present
+1. Click **"Mark All Present"** button (top right)
+2. All weekdays are marked in one click
+
+### Switch to Previous Month
+1. Click **"←"** button next to month name
+2. Table updates to show previous month dates
+
+### View Attendance Percentage
+1. Look at top-right card
+2. Shows current month's attendance %
+
+### Logout
+1. Click **"Logout"** button (top right)
+2. Returns to login page
+
+## 📱 Mobile Tips
+
+- Touch-friendly buttons and spacing
+- Attendance table scrolls horizontally
+- Calendar dates display in compact format
+- Full functionality on all screen sizes
+
+## 🎨 Status Color Guide
+
+- 🟢 **Green**: Present day
+- 🔴 **Red**: Absent day
+- 🟡 **Yellow**: Leave/Holiday marked
+- ⚪ **White/Gray**: Not marked or weekend
+- 🔵 **Blue**: Today's date highlight
+
+## 📝 Attendance Rules
+
+✅ Can mark past dates and today
+❌ Cannot mark future dates
+✅ Weekends auto-excluded (Sat & Sun)
+✅ No mark = remains unmarked
+✅ Can update by marking again
+
+## 🔧 Keyboard Shortcuts
+
+- **Tab** - Navigate OTP input fields
+- **Backspace** - Delete previous OTP digit
+- **Numbers only** - OTP accepts only digits 0-9
+
+## 💡 Pro Tips
+
+1. **Check OTP on screen** - Demo shows OTP after sending
+2. **Use same browser** - Attendance data saved per browser
+3. **Resend OTP** - If not received, click "Resend OTP"
+4. **Export data** - Take screenshots of attendance table
+5. **Mark at month end** - Ensures accurate monthly records
+
+## ⚠️ Important Notes
+
+- Data stored locally in browser (not cloud)
+- Clearing browser cache = data lost
+- Each employee has separate login
+- OTP changes every time you request
+- Session expires after logout
+
+## 👛 Help & Support
+
+For issues:
+1. Check demo credentials are correct
+2. Ensure phone/email match exactly
+3. Clear browser cache and retry
+4. Try different demo employee
+5. Check browser console for errors
+
+---
+
+**Need Full Documentation?** See `EMPLOYEE_PORTAL_README.md`
+
+**Happy Tracking! 📊**
